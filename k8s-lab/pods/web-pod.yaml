@@ -9,6 +9,7 @@ spec:
   containers:
   - name: web
     image: employees-web:v1
+    imagePullPolicy: IfNotPresent
     ports:
     - containerPort: 8080
     env:
